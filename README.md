@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌱 EcoSphere – Carbon Footprint Awareness Platform
 
-## Getting Started
+EcoSphere is a web-based platform designed to help individuals understand, track, and reduce their carbon footprint through personalized insights, sustainability challenges, and educational resources.
 
-First, run the development server:
+## 🚀 Features
+
+### 📊 Carbon Footprint Calculator
+
+Calculate your annual carbon emissions based on:
+
+* Transportation habits
+* Electricity consumption
+* Diet choices
+* Water usage
+* Waste generation
+
+### 📈 Sustainability Dashboard
+
+Track your environmental impact with:
+
+* Carbon reduction trends
+* Emission breakdown analysis
+* Eco score system
+* Progress monitoring
+
+### 🎯 Eco Challenges
+
+Participate in sustainability challenges such as:
+
+* Car-Free Tuesday
+* Meatless Sprint Week
+* Plastic Purge Week
+* Power Down Sunday
+
+Earn achievements and build eco-friendly habits.
+
+### 💡 Personalized Suggestions
+
+Receive actionable recommendations to:
+
+* Reduce emissions
+* Save energy and water
+* Minimize waste
+* Improve sustainability practices
+
+### 📚 Sustainability Knowledge Hub
+
+Access articles and guides on:
+
+* Climate science
+* Renewable energy
+* Sustainable living
+* Environmental news
+
+## 🛠️ Tech Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Chart.js / Recharts
+* Responsive Design
+
+## 🌍 Project Objective
+
+The goal of EcoSphere is to make carbon footprint awareness simple, engaging, and actionable. By combining tracking tools, educational resources, and gamification, the platform empowers users to make environmentally responsible decisions and contribute to a greener future.
+
+## 📱 Responsive Design
+
+The platform is fully responsive and optimized for:
+
+* Desktop
+* Tablet
+* Mobile Devices
+
+## 🔒 Quality Standards
+
+The application is built with a strong focus on:
+
+* Code Quality
+* Security
+* Efficiency
+* Testing
+* Accessibility
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+* Home Page
+* Carbon Calculator
+* Sustainability Dashboard
+* Challenges Page
+* Knowledge Hub
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/carbon-footprint.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project was developed as part of a sustainability-focused innovation challenge to promote carbon footprint awareness and environmental responsibility.
